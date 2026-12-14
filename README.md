@@ -4,15 +4,15 @@
 
 <div width="100%" display="flex">
   <a href="https://github.com/Fareeh10?tab=repositories">
-        <img src="./assets/gemini-svg-2.svg" width="32.6%" alt="Projects" />
+        <img src="./assets/gemini-svg-2.svg" width="32.5%" alt="Projects" />
       </a>
 
   <a href="https://www.linkedin.com/in/fareehkv">
-        <img src="./assets/gemini-svg-3.svg" width="32.6%" alt="LinkedIn" />
+        <img src="./assets/gemini-svg-3.svg" width="32.5%" alt="LinkedIn" />
       </a>
 
 <a href="mailto:fareehkv@gmail.com">
-        <img src="./assets/gemini-svg-4.svg" width="32.6%" alt="Contact" />
+        <img src="./assets/gemini-svg-4.svg" width="32.5%" alt="Contact" />
       </a>
       
 </div>
