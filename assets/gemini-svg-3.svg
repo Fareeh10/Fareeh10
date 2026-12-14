@@ -1,0 +1,16 @@
+<svg width="290" height="145" viewBox="0 0 290 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="290" height="145" rx="18" fill="#0B1220" />
+  <circle cx="255" cy="40" r="78" fill="#13223D" fill-opacity="0.7" />
+  <rect x="0.75" y="0.75" width="288.5" height="143.5" rx="17.25" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <rect x="24" y="24" width="38" height="38" rx="10" fill="#13223D" stroke="#263B61" stroke-width="1" />
+  <path d="M40 46L37 49C35.3 50.7 32.7 50.7 31 49C29.3 47.3 29.3 44.7 31 43L34 40M46 40L49 37C50.7 35.3 50.7 32.7 49 31C47.3 29.3 44.7 29.3 43 31L40 34M38 45L45 38" transform="translate(3, 3)" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" />
+
+  
+  <path d="M254 34H263V43M263 34L253 44" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <text x="24" y="100" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="21" font-weight="700">LinkedIn</text>
+  <text x="24" y="123" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Let's connect</text>
+</svg>
