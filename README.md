@@ -1,68 +1,104 @@
-<!-- HERO BANNER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0B1A,100:1A153A&height=200&section=header&text=Fareeh%20KV&fontSize=52&fontColor=FFFFFF&fontAlign=10&fontAlignY=48&desc=CS%20student%20and%20web%20%26%20mobile%20developer%20building%20with%20React,%20React%20Native,%20and%20Node.js.&descSize=16&descColor=A09CB8&descAlign=10&descAlignY=72" width="100%" />
+<!-- HEADER -->
+<div align="left">
+  <h1>Hi, I'm Fareeh KV 👋</h1>
+  <p>
+    <strong>Full-Stack & Mobile Developer</strong> · B.Tech Computer Science & Engineering (2023–2027)
+  </p>
+  <p>
+    Building practical web and mobile applications that solve real-world problems—currently developing <strong>AgriMithra</strong> and exploring scalable React Native & TypeScript architectures.
+  </p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/fareehkv">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:fareehkv@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/Fareeh10?tab=repositories">
+      <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    </a>
+  </p>
 </div>
 
-<!-- NAVIGATION CARDS -->
-<table width="100%">
+---
+
+### 🛠️ Tech Stack
+
+<table>
   <tr>
-    <td width="33%" align="left">
-      <a href="https://github.com/Fareeh10?tab=repositories">
-        <img src="https://img.shields.io/badge/Projects-All_my_repositories-121024?style=for-the-badge&logo=github&logoColor=7C65F6" width="100%" />
-      </a>
+    <td width="180"><strong>Frontend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind&perline=6" alt="Frontend Stack" />
     </td>
-    <td width="33%" align="left">
-      <a href="https://www.linkedin.com/in/fareehkv">
-        <img src="https://img.shields.io/badge/LinkedIn-Let's_connect-121024?style=for-the-badge&logo=linkedin&logoColor=7C65F6" width="100%" />
-      </a>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=6" alt="Backend Stack" />
     </td>
-    <td width="33%" align="left">
-      <a href="mailto:fareehkv@gmail.com">
-        <img src="https://img.shields.io/badge/Contact-Work_with_me-121024?style=for-the-badge&logo=gmail&logoColor=7C65F6" width="100%" />
-      </a>
+  </tr>
+  <tr>
+    <td><strong>Mobile</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react&perline=6" alt="React Native" />
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+      <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Languages & Tools</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python,c,git,github,vscode&perline=6" alt="Languages and Tools" />
     </td>
   </tr>
 </table>
 
-<br />
+---
 
-<!-- CONTRIBUTIONS & STREAK (Matches Screenshot 1 & 3) -->
+### 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌾 AgriMithra</h3>
+      <p><em>Integrated Agriculture & Animal Husbandry Platform</em></p>
+      <p>
+        A mobile app built for farmers featuring crop recommendations, AI-powered crop diagnosis, fertilizer & pesticide calculators, a farming community, and an online marketplace.
+      </p>
+      <p>
+        <code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 MES Result Analyzer</h3>
+      <p><em>Examination Result Processing & Analytics</em></p>
+      <p>
+        Full-stack web application built for MES College of Engineering to automate KTU result processing. Extracts batch grades from PDFs, generates reports, and visualizes subject-wise analytics.
+      </p>
+      <p>
+        <code>JavaScript</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>PDFKit</code> <code>Chart.js</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🕌 Bait-un Noor</h3>
+      <p><em>Online Religious Education Platform</em></p>
+      <p>
+        A responsive, accessible web platform designed for an online religious education institute based in the UAE, featuring a clean, modern user interface.
+      </p>
+      <p>
+        <code>React</code> <code>Tailwind CSS</code> <code>JavaScript</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📈 GitHub Activity
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Fareeh10&theme=midnight-purple&background=0D0B1A&border=1F1B3A&stroke=1F1B3A&ring=7C65F6&fire=7C65F6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7C65F6&sideLabels=7C65F6&dates=A09CB8&border_radius=12" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fareeh10&theme=react-dark&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph" />
 </div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fareeh10&bg_color=0D0B1A&color=A09CB8&line=7C65F6&point=FFFFFF&area=true&area_color=7C65F6&border_color=1F1B3A&hide_border=false&custom_title=Contributions%20Graph" width="100%" />
-</div>
-
-<br />
-
-<!-- FEATURED PROJECTS (Matches Screenshot 2 Repo Cards) -->
-### Featured Projects
-
-<a href="https://github.com/Fareeh10/MES-Result-Analyzer">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fareeh10&repo=MES-Result-Analyzer&bg_color=0D0B1A&title_color=7C65F6&text_color=A09CB8&icon_color=7C65F6&border_color=1F1B3A&border_radius=12" width="100%" />
-</a>
-
-> **MES Result Analyzer** — Full-stack web application developed for MES College of Engineering to automate KTU examination result processing, grade extraction, and subject-wise analytics (`JavaScript` · `Node.js` · `Express.js` · `MongoDB` · `PDFKit` · `Chart.js`).
-
-<a href="https://github.com/Fareeh10/AgriMithra">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fareeh10&repo=AgriMithra&bg_color=0D0B1A&title_color=7C65F6&text_color=A09CB8&icon_color=7C65F6&border_color=1F1B3A&border_radius=12" width="100%" />
-</a>
-
-> **AgriMithra** — Integrated agriculture & animal husbandry mobile app featuring crop recommendations, AI crop assistance, fertilizer calculation, and a marketplace (`React Native` · `Expo` · `TypeScript` · `Node.js` · `MongoDB`).
-
-<a href="https://github.com/Fareeh10/Bait-un-Noor">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fareeh10&repo=Bait-un-Noor&bg_color=0D0B1A&title_color=7C65F6&text_color=A09CB8&icon_color=7C65F6&border_color=1F1B3A&border_radius=12" width="100%" />
-</a>
-
-> **Bait-un Noor** — Responsive web platform for an online religious education institute based in the UAE (`React` · `Tailwind CSS` · `JavaScript`).
-
-<br />
-
-<!-- TECH STACK -->
-### Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,mongodb,python,c,git,github,vscode&theme=dark" />
-</p>
