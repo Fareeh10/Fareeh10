@@ -84,20 +84,3 @@ change my readme to something like what i have shown above
 `JavaScript` · `Node.js` · `Express.js` · `MongoDB` · `PDFKit` · `Chart.js`
 
 ---
-
-<h3>AgriMithra — Integrated Agriculture & Animal Husbandry Platform</h3>
-
-A mobile application designed to provide digital solutions for farmers, featuring crop recommendations, AI-powered crop assistance, fertilizer calculation, agricultural community interaction, and an online marketplace.
-
-`React Native` · `Expo` · `TypeScript` · `Node.js` · `Express.js` · `MongoDB`
-
----
-
-<h3>Bait-un Noor — Online Religious Education Platform</h3>
-
-A responsive website for an online religious education platform based in the UAE, featuring a modern user interface and a clean, accessible design.
-
-`React` · `Tailwind CSS` · `JavaScript`
-
-
-change my readme to something like what i have shown above
