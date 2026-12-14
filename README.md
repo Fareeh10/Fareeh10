@@ -1,28 +1,26 @@
 <div align="center">
-  
-<img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F5C,50:155EEF,100:00C2FF&height=220&section=header&text=Hi,%20I%20am%20Fareeh%20KV&fontSize=48&fontColor=FFFFFF&fontAlignY=38"
-    width="100%"
-    alt="FAREEH KV"
-    style="display: block;"
-  /><img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&pause=1000&color=00C2FF&center=true&vCenter=true&width=500&lines=Web+%26+App+Developer;Building+Web+Applications;Exploring+Mobile+Development;Turning+Ideas+Into+Reality"
-    alt="Typing SVG"
-  />
-
-</a>
-
-<br>
-<a href="https://www.linkedin.com/in/fareehkv">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:fareehkv@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/Fareeh10">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
+  <img src="./assets/hero.svg" width="100%" alt="Fareeh KV Hero Card" />
 </div>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="4">
+  <tr>
+    <td width="33.3%">
+      <a href="https://github.com/Fareeh10?tab=repositories">
+        <img src="./assets/card-projects.svg" width="100%" alt="Projects" />
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="https://www.linkedin.com/in/fareehkv">
+        <img src="./assets/card-linkedin.svg" width="100%" alt="LinkedIn" />
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="mailto:fareehkv@gmail.com">
+        <img src="./assets/card-contact.svg" width="100%" alt="Contact" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <h2>About</h2>
 
