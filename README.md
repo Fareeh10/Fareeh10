@@ -1,26 +1,21 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Fareeh KV Hero Card" />
+  <img src="./assets/gemini-svg.svg" width="100%" alt="Fareeh KV Hero Card" />
 </div>
 
-<table width="100%" border="0" cellspacing="0" cellpadding="4">
-  <tr>
-    <td width="33.3%">
-      <a href="https://github.com/Fareeh10?tab=repositories">
-        <img src="./assets/card-projects.svg" width="100%" alt="Projects" />
+<div width="100%" display="flex">
+  <a href="https://github.com/Fareeh10?tab=repositories">
+        <img src="./assets/gemini-svg-2.svg" width="33%" alt="Projects" />
       </a>
-    </td>
-    <td width="33.3%">
-      <a href="https://www.linkedin.com/in/fareehkv">
-        <img src="./assets/card-linkedin.svg" width="100%" alt="LinkedIn" />
+
+  <a href="https://www.linkedin.com/in/fareehkv">
+        <img src="./assets/gemini-svg-3.svg" width="33%" alt="LinkedIn" />
       </a>
-    </td>
-    <td width="33.3%">
-      <a href="mailto:fareehkv@gmail.com">
-        <img src="./assets/card-contact.svg" width="100%" alt="Contact" />
+
+<a href="mailto:fareehkv@gmail.com">
+        <img src="./assets/gemini-svg-4.svg" width="33%" alt="Contact" />
       </a>
-    </td>
-  </tr>
-</table>
+      
+</div>
 
 <h2>About</h2>
 
@@ -64,6 +59,27 @@ Computer Science student passionate about web and mobile application development
 <h3>MES Result Analyzer — Examination Result Processing & Analytics</h3>
 
 A full-stack web application developed for MES College of Engineering to automate KTU examination result processing. Extracts batch-wise student grades from result PDFs, generates downloadable Grade Reports and Analysis Reports, and provides subject-wise performance analytics, graphical visualizations, and administrative management.
+
+`JavaScript` · `Node.js` · `Express.js` · `MongoDB` · `PDFKit` · `Chart.js`
+
+---
+
+<h3>AgriMithra — Integrated Agriculture & Animal Husbandry Platform</h3>
+
+A mobile application designed to provide digital solutions for farmers, featuring crop recommendations, AI-powered crop assistance, fertilizer calculation, agricultural community interaction, and an online marketplace.
+
+`React Native` · `Expo` · `TypeScript` · `Node.js` · `Express.js` · `MongoDB`
+
+---
+
+<h3>Bait-un Noor — Online Religious Education Platform</h3>
+
+A responsive website for an online religious education platform based in the UAE, featuring a modern user interface and a clean, accessible design.
+
+`React` · `Tailwind CSS` · `JavaScript`
+
+
+change my readme to something like what i have shown above
 
 `JavaScript` · `Node.js` · `Express.js` · `MongoDB` · `PDFKit` · `Chart.js`
 
